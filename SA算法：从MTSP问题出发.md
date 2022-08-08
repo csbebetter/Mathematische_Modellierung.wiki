@@ -30,7 +30,7 @@ if p < p_accept:
     - 更新温度，进入下一次退火
 - 更新**固定温度最优解**与**全局最优解**
 
-SA的详细过程如下，理解即可，不必纠结每个函数的实现。
+SA的详细过程如下（作为SA类中的函数），理解即可，不必纠结每个函数的实现。
 ```python
    def sa_process_iterator(self, solution, get_distance_func):
         while self.T > self.T_end:
